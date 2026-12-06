@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/ZooShopApi/ZooShopApi.csproj" />
+  <Project Path="src/ZooDesk/ZooDesk.csproj" />
+</Solution>
